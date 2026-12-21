@@ -1,0 +1,24 @@
+{
+  "HMIS_institutional_deliveries": {
+    "publisher": "Ministry of Health and Family Welfare, Government of India",
+    "release": "PIB Release ID 285898",
+    "date": "2026-03-13",
+    "url": "https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=285898",
+    "table": "Annexure II",
+    "note": "Institutional delivery counts are explicitly attributed to HMIS."
+  },
+  "State_MMR": {
+    "publisher": "Registrar General of India / Sample Registration System",
+    "release": "PIB Release ID 285898",
+    "date": "2026-03-13",
+    "url": "https://www.pib.gov.in/newsite/archiveContent.aspx?lang=2&reg=48&relid=285898",
+    "table": "Annexure I",
+    "unit": "Maternal deaths per 100,000 live births",
+    "note": "MMR data is SRS, not HMIS."
+  },
+  "HMIS_metadata": {
+    "publisher": "Ministry of Statistics and Programme Implementation",
+    "document": "Compendium of Datasets and Registries in India, 2024",
+    "url": "https://mospi.gov.in/sites/default/files/publication_reports/Compendium_of_Datasets_and_Registries_in_India_2024_0.pdf"
+  }
+}

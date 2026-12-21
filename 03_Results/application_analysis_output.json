@@ -1,0 +1,51 @@
+{
+  "india_mmr_srs_2021_23": 88,
+  "deliveries_fy_2022_23": 20165533,
+  "deliveries_fy_2024_25": 19355420,
+  "delivery_change": -810113,
+  "delivery_change_percent": -4.02,
+  "five_highest_state_mmr": [
+    {
+      "State_UT": "Odisha",
+      "SRS_2021_23": 153
+    },
+    {
+      "State_UT": "Chhattisgarh",
+      "SRS_2021_23": 146
+    },
+    {
+      "State_UT": "Madhya Pradesh",
+      "SRS_2021_23": 142
+    },
+    {
+      "State_UT": "Uttar Pradesh",
+      "SRS_2021_23": 141
+    },
+    {
+      "State_UT": "Assam",
+      "SRS_2021_23": 110
+    }
+  ],
+  "five_lowest_state_mmr": [
+    {
+      "State_UT": "Andhra Pradesh",
+      "SRS_2021_23": 30
+    },
+    {
+      "State_UT": "Kerala",
+      "SRS_2021_23": 30
+    },
+    {
+      "State_UT": "Tamil Nadu",
+      "SRS_2021_23": 35
+    },
+    {
+      "State_UT": "Maharashtra",
+      "SRS_2021_23": 36
+    },
+    {
+      "State_UT": "Gujarat",
+      "SRS_2021_23": 51
+    }
+  ]
+}
